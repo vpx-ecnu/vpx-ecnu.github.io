@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-01T10:19:36.368813Z",
+  "updatedAt": "2026-12-01T20:58:48.028859Z",
   "publications": [
     {
       "id": "project-pub-1",
@@ -136,30 +136,30 @@
       "title": "SuPer Deep: A Surgical Perception Framework for Robotic Tissue Manipulation using Deep Learning for Feature Extraction",
       "venue": "IEEE Conference on Robotics and Automation (ICRA) 2021",
       "url": "https://sites.google.com/ucsd.edu/super-framework",
-      "image": "/publications/recent_images/fe2506996ba4.png",
+      "image": "/publications/recent_images/b15510d103fe.png",
       "mediaType": "image",
-      "media": "/publications/recent_images/fe2506996ba4.png",
-      "poster": "/publications/recent_images/fe2506996ba4.png"
+      "media": "/publications/recent_images/b15510d103fe.png",
+      "poster": "/publications/recent_images/b15510d103fe.png"
     },
     {
       "id": "project-pub-15",
       "title": "SuPer: A Surgical Perception Framework for Endoscopic Tissue Manipulation with Surgical Robotics",
       "venue": "IEEE Robotics and Automation Letters 2020",
       "url": "https://sites.google.com/ucsd.edu/super-framework",
-      "image": "/publications/recent_images/38f96ca467fe.png",
+      "image": "/publications/recent_images/84c7c5d93613.png",
       "mediaType": "image",
-      "media": "/publications/recent_images/38f96ca467fe.png",
-      "poster": "/publications/recent_images/38f96ca467fe.png"
+      "media": "/publications/recent_images/84c7c5d93613.png",
+      "poster": "/publications/recent_images/84c7c5d93613.png"
     },
     {
       "id": "project-pub-16",
       "title": "Robust Estimation of Similarity Transformation for Visual Object Tracking",
       "venue": "The Conference on Association for the Advancement of Artificial Intelligence (AAAI) 2019",
       "url": "https://sites.google.com/view/ldestracker",
-      "image": "/publications/recent_images/453fa9ce12ff.png",
+      "image": "/publications/recent_images/990adcdc7775.png",
       "mediaType": "image",
-      "media": "/publications/recent_images/453fa9ce12ff.png",
-      "poster": "/publications/recent_images/453fa9ce12ff.png"
+      "media": "/publications/recent_images/990adcdc7775.png",
+      "poster": "/publications/recent_images/990adcdc7775.png"
     }
   ]
 }
